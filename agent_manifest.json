@@ -1,6 +1,6 @@
 {
-  "latest_version": "23.19.2",
-  "download_url": "https://github.com/kasunvimukthi/Python-rpa-assistant/releases/download/v23.19.2/IHELM_Runner_Agent_23.19.2.exe",
-  "sha256": "f9b06ce02008f7dd8ac8a593e8d2f8b007aa1799cc51588909f561ef8144ced6",
-  "signature": "RZ6ntOhzQCLtkH9vwB12LgjTHwzDn7LbrQ+0DQqF8ZwJISsTHuAg0B5XXoFc2YbOUeXKJ8CKhds0W0Q8CadVBQ=="
+  "latest_version": "23.20.0",
+  "download_url": "https://github.com/kasunvimukthi/Python-rpa-assistant/releases/download/v23.20.0/IHELM_Runner_Agent_23.20.0.exe",
+  "sha256": "48a91decf02399999ca64867a85f4ad82763bd3d50768999ba741a11fd802b98",
+  "signature": "0DNJwC+Ew+Lqa4t08MI99DkAP0066BH+3iS03Qw2wmx+DWQ39NefkCLIeeEFACeI7zfEgTDplWIu0aT1eEL5Aw=="
 }
